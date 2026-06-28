@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Carrusel de Creaciones</title>
+
+<link rel="icon" href="Imagenes/Aurora Boreal Montañas.jpg" type="image/x-icon">
+
+<style>
+h1{
+    text-align:center;
+    font-family:"Times New Roman", Times, serif;
+    color:white;
+    margin-top:40px;
+    text-shadow:2px 2px 5px black;
+}
+
+
+
+/* ========================= */
+/* TITULO CARRUSEL */
+/* ========================= */
+
+h1{font-size:26pt;margin:40px 0;}
+
+
+/* ========================= */
+/* CARRUSEL */
+/* ========================= */
+
+.contenedor-carrusel{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    margin-top:30px;
+}
+
+.carrusel{
+    display:flex;
+    gap:20px;
+    width:900px;
+    overflow:hidden;
+    scroll-behavior:smooth;
+}
+
+.carrusel img{
+    width:190px;
+    height:320px;
+    object-fit:cover;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+    flex-shrink:0;
+}
+
+.carrusel img:hover{
+    transform:translateY(-8px);
+}
+
+.boton{
+    width:60px;
+    height:60px;
+    border:none;
+    border-radius:50%;
+    font-size:30px;
+    cursor:pointer;
+}
+
+/* ========================= */
+/* VISOR */
+/* ========================= */
+
+.visor{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.9);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.visor img{
+    max-width:90%;
+    max-height:90%;
+    border-radius:20px;
+}
+
+.cerrar{
+    position:absolute;
+    top:20px;
+    right:40px;
+    color:white;
+    font-size:40px;
+    cursor:pointer;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+    text-align:center;
+    margin-top:40px;
+    margin-bottom:20px;
+    color:white;
+    text-shadow:1px 1px 3px black;
+}
+body {
+    margin:0;
+    padding:0;
+    background-image:url("Imagenes/Aurora Boreal Montañas.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    font-family:"Times New Roman", Times, serif;
+    font-size:12pt;
+    color:white;
+    text-align:center;
+}
+ .menu {
+  display: block;
+  position: relative;
+  height: 76px;
+  width: 120px;
+  margin: 0;
+  overflow: hidden;
+}
+
+/* Bordes superiores */
+
+.menu.inicio {
+  border-top: #ffc000 0.3em solid;
+}
+
+.menu.videos {
+  border-top: #b81800 0.3em solid;
+}
+
+.menu.carrusel {
+  border-top: #00a53c 0.3em solid;
+}
+
+.menu.submundo {
+  border-top: #9600b4 0.3em solid;
+}
+
+.menu > span {
+  display: block;
+  position: absolute;
+  overflow: hidden;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 0%;
+  transition: 0.5s ease-in-out;
+  -webkit-transition: 0.5s ease-in-out;
+}
+
+.menu:after, .menu > span > span {
+  display: block;
+  text-align: center;
+  border-radius: 0em;
+  padding: 2em 0 1.5em;
+}
+
+.menu:after {
+  content: attr(data-title);
+  width: 100%;
+  background: #000;
+  color: #fff; 
+}
+
+.menu > span > span {
+  width: 120px;
+  color: #fff;
+}
+
+.menu.inicio > span > span {
+  background: #ffc000;
+}
+
+.menu.carrusel > span > span {
+  background: #00a53c;
+}
+
+.menu.videos > span > span {
+  background: #b81800;
+}
+
+.menu.submundo > span > span {
+    background: #9600b4;
+}
+
+.menu:hover > span {
+    height: 100%; 
+}
+ul{
+    float: left;
+    list-style-type: none;
+    padding: 0; 
+    /* AÑADIMOS */
+    position: relative; 
+    left: 50%;
+    }
+li{
+    float: left;
+    /* AÑADIMOS */
+    position: relative; 
+    right: 50%;
+    }
+   
+    body, h2, h3, h4, h5, h6, p, a, footer {
+    font-family:"Times New Roman", Times, serif;
+    font-size:12pt;
+    color:white;
+    text-align:center;
+}
+</style>
+
+</head>
+
+<body>
+
+<ul>
+<li>
+<a class="menu inicio" href="Inicio.html" data-title="Inicio">
+<span>
+<span>Inicio</span>
+</span>
+</a>
+</li>
+
+<li>
+<a class="menu carrusel" href="#" data-title="Carrusel de creaciones">
+<span>
+<span>Carrusel de creaciones</span>
+</span>
+</a>
+</li>
+
+<li>
+<a class="menu videos" href="Videos.html" data-title="Videos HTML/MINECRAFT">
+<span>
+<span>Videos HTML/MINECRAFT</span>
+</span>
+</a>
+</li>
+
+<li>
+<a class="menu submundo" href="Submundos.html" data-title="Videos de Submundos">
+<span>
+<span>Videos de Submundos</span>
+</span>
+</a>
+</li>
+
+</ul>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<h1>CARRUSEL DE CREACIONES DE MINECRAFT</h1>
+
+
+<div class="contenedor-carrusel">
+
+<button class="boton" onclick="moverIzquierda()">❮</button>
+
+<div class="carrusel" id="carrusel">
+
+<img src="Imagenes/Bob  Esponja.jpg">
+<img src="Imagenes/Cooki.jpg">
+<img src="Imagenes/Corazón.jpg">
+<img src="Imagenes/Creeper.jpg">
+<img src="Imagenes/Draculaura.jpg">
+<img src="Imagenes/Fantasma Rojo de Pac-Man.jpg">
+<img src="Imagenes/Finn el humano.jpg">
+<img src="Imagenes/Mariposa verde.jpg">
+<img src="Imagenes/Mariposa.jpg">
+<img src="Imagenes/Medusa en Minecraft.jpg">
+<img src="Imagenes/Medusa.jpg">
+<img src="Imagenes/Moño.jpg">
+<img src="Imagenes/Panda.jpg">
+<img src="Imagenes/Patricio Estrella.jpg">
+<img src="Imagenes/Payaso.jpg">
+<img src="Imagenes/Screem.jpg">
+<img src="Imagenes/Spiderman.png">
+<img src="Imagenes/Torre.png">
+
+</div>
+
+<button class="boton" onclick="moverDerecha()">❯</button>
+
+</div>
+
+
+<div id="visor" class="visor">
+<span class="cerrar" onclick="cerrarImagen()">✖</span>
+<img id="imagenGrande">
+</div>
+
+<footer>
+© 2026 Minecraft. Todos los derechos reservados.
+</footer>
+
+<script>
+
+const carrusel = document.getElementById("carrusel");
+
+function moverDerecha(){
+    carrusel.scrollBy({
+        left:220,
+        behavior:"smooth"
+    });
+}
+
+function moverIzquierda(){
+    carrusel.scrollBy({
+        left:-220,
+        behavior:"smooth"
+    });
+}
+
+const imagenes = document.querySelectorAll(".carrusel img");
+
+imagenes.forEach(function(img){
+
+    img.addEventListener("click",function(){
+
+        document.getElementById("visor").style.display="flex";
+
+        document.getElementById("imagenGrande").src=this.src;
+
+    });
+
+});
+
+function cerrarImagen(){
+    document.getElementById("visor").style.display="none";
+}
+
+</script>
+
+</body>
+</html>

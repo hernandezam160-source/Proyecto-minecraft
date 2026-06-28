@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Minecraft</title>
+	<link rel="shortcut icon" type="image/x-icon" href="Imagenes/minecraft.jpg" />
+	<style>
+ body {
+body, h2, h3, h4, h5, h6, p, div, a, li, ul {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 12pt;
+}
+ /*background-size:  1920px 1080px; PARA DARLE DIMENSION AL FONDO DE PANTALLA*/
+  .menu {
+  display: block;
+  position: relative;
+  height: 76px;
+  width: 120px;
+  margin: 0;
+  overflow: hidden;
+}
+
+/* Bordes superiores */
+
+.menu.inicio {
+  border-top: #ffc000 0.3em solid;
+}
+
+.menu.videos {
+  border-top: #b81800 0.3em solid;
+}
+
+.menu.carrusel {
+  border-top: #00a53c 0.3em solid;
+}
+
+.menu.submundo {
+  border-top: #9600b4 0.3em solid;
+}
+
+.menu > span {
+  display: block;
+  position: absolute;
+  overflow: hidden;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 0%;
+  transition: 0.5s ease-in-out;
+  -webkit-transition: 0.5s ease-in-out;
+}
+
+.menu:after, .menu > span > span {
+  display: block;
+  text-align: center;
+  border-radius: 0em;
+  padding: 2em 0 1.5em;
+}
+
+.menu:after {
+  content: attr(data-title);
+  width: 100%;
+  background: #000;
+  color: #fff; 
+}
+
+.menu > span > span {
+  width: 120px;
+  color: #fff;
+}
+
+.menu.inicio > span > span {
+  background: #ffc000;
+}
+
+.menu.carrusel > span > span {
+  background: #00a53c;
+}
+
+.menu.videos > span > span {
+  background: #b81800;
+}
+
+.menu.submundo > span > span {
+    background: #9600b4;
+}
+
+.menu:hover > span {
+    height: 100%; 
+}
+
+ul{
+    float: left;
+    list-style-type: none;
+    padding: 0; 
+    /* AÑADIMOS */
+    position: relative; 
+    left: 50%;
+    }
+li{
+    float: left;
+    /* AÑADIMOS */
+    position: relative; 
+    right: 50%;
+    }
+  
+//PARA EL TÍTULO DE MINECRAFT ARRIBA
+div {
+  color: #727272;
+  text-align: center;
+}
+
+p {
+  margin: 16px;
+  font-size: 16px;//TAMAÑO DE LOS DERECHOS RESERVADOS
+  color: #ccc;
+  text-transform: uppercase;
+  font-weight: 600;
+  transition: all 1s ease-in-out;
+  position: relative;
+
+  &::before {
+    content: attr(data-item);
+    transition: all 1s ease-in-out;
+    color: #8254ff;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 0;
+    overflow: hidden;
+  }
+
+  &:hover {
+    &::before {
+      width: 100%;
+    }
+  }
+}
+
+
+}
+
+// Developed by http://grohit.com/
+footer {
+  position: absolute;
+  font-size: 12px;
+  bottom: 0;
+  width: 100%;
+  height: 60px;
+  line-height: 60px;
+  font-size: 14px;
+  background-color: #f1f1f1;
+  color: #000000;
+  text-align: center;
+
+  a {
+    text-decoration: none;
+    color: inherit;
+    border-bottom: 1px solid;
+
+    &:hover {
+      border-bottom: 1px transparent;
+    }
+  }
+}
+body {
+    color: white;
+    text-align: center;
+}
+h1, h4{
+    text-align:center;
+    color:white;
+    font-size:26pt;
+    margin:40px 0;
+    text-shadow:2px 2px 5px black;
+}
+
+h1, h2, h3, p, div {
+    color: white;
+    text-align: center;
+}
+.descargas{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin:20px 0;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:12px 20px;
+    color:#fff;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+.play{
+    background:#34A853;
+}
+
+.apple{
+    background:#000;
+}
+
+.windows{
+    background:#0078D4;
+}
+.tiendas{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    margin:30px 0;
+    flex-wrap:wrap;
+}
+
+.tiendas img{
+    width:180px;
+    height:auto;
+    transition:0.3s;
+}
+
+.tiendas img:hover{
+    transform:scale(1.08);
+}
+    </style>
+</head>
+<body background="Imagenes/m2.jpeg">
+  
+  <ul>
+<li><a class="menu inicio" href="#" data-title="Inicio"><span>
+    <span>Inicio</span>
+  </span></a></li>
+<li><a class="menu carrusel" href="Carrusel.html" data-title="Carrusel de creaciones">
+  <span>
+    <span>Carrusel de creaciones</span>
+  </span>
+  </a></li>
+  <li><a class="menu videos" href="Videos.html" data-title="Videos HTML/MINECRAFT">
+  <span>
+    <span>Videos HTML/MINECRAFT</span>
+  </span>
+  </a></li>
+    <li><a class="menu submundo" href="Submundos.html" data-title="Videos de Submundos">
+  <span>
+    <span>Videos de Submundos</span>
+  </span>
+  </a></li>
+</ul>
+  
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+   <h1>QUE ES HTML</h1>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <h2>¿Qué es HTML? HTML (HyperText Markup Language) es el lenguaje que se utiliza para crear la estructura de una página web. Con HTML puedes definir elementos como títulos, párrafos, imágenes, enlaces, botones, menús, formularios y más.</h2>
+
+Ejemplo básico:
+
+<h3>Bienvenido a mi página</h3>
+<p>Este es un párrafo.</p>
+<a href="https://www.google.com"><h2>Ir a Google</h2></a>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <h4>¿Qué es Minecraft?</h3>
+
+<h5>Minecraft es un videojuego de construcción y supervivencia desarrollado originalmente por Mojang. Los jugadores pueden explorar mundos generados de forma procedimental, recolectar recursos, fabricar herramientas, construir estructuras y jugar tanto en solitario como en servidores multijugador.
+
+Su característica principal es que todo está formado por bloques, permitiendo una gran libertad creativa.</h5>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+<div class="tiendas">
+
+    <a href="https://play.google.com/store/apps/details?id=com.mojang.minecraftpe&pcampaignid=web_share" target="_blank">
+        <img src="Imagenes/gp.png" alt="Google Play">
+    </a>
+
+    <a href="https://apps.apple.com/es/app/minecraft/id479516143" target="_blank">
+        <img src="Imagenes/que-es-app-store.png" alt="App Store">
+    </a>
+
+    <a href="https://apps.microsoft.com/detail/9pj8266bhfwn?hl=es-MX&gl=MX" target="_blank">
+        <img src="Imagenes/Store.jpg" alt="Microsoft Store">
+    </a>
+
+</div>
+
+
+
+    <footer>
+        <center><p>© 2026 Minecraft. Todos los derechos reservados.</p></center>
+    </footer>
+</body>
+</html>

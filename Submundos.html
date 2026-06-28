@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Submundos</title>
+       <link rel="shortcut icon" type="image/x-icon" href="Imagenes/Flor de cerezo dia.jpg" />
+	<style>
+  body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 12pt;
+    color: white;
+    text-align: center;
+}
+
+ .menu {
+  display: block;
+  position: relative;
+  height: 76px;
+  width: 120px;
+  margin: 0;
+  overflow: hidden;
+}
+
+/* ========================= */
+/* TITULO */
+/* ========================= */
+
+h1{
+    text-align:center;
+    color:white;
+    font-size:26pt;
+    margin:40px 0;
+    text-shadow:2px 2px 5px black;
+}
+/* Bordes superiores */
+
+.menu.inicio {
+  border-top: #ffc000 0.3em solid;
+}
+
+.menu.videos {
+  border-top: #b81800 0.3em solid;
+}
+
+.menu.carrusel {
+  border-top: #00a53c 0.3em solid;
+}
+
+.menu.submundo {
+  border-top: #9600b4 0.3em solid;
+}
+
+.menu > span {
+  display: block;
+  position: absolute;
+  overflow: hidden;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 0%;
+  transition: 0.5s ease-in-out;
+  -webkit-transition: 0.5s ease-in-out;
+}
+
+.menu:after, .menu > span > span {
+  display: block;
+  text-align: center;
+  border-radius: 0em;
+  padding: 2em 0 1.5em;
+}
+
+.menu:after {
+  content: attr(data-title);
+  width: 100%;
+  background: #000;
+  color: #fff; 
+}
+
+.menu > span > span {
+  width: 120px;
+  color: #fff;
+}
+
+.menu.inicio > span > span {
+  background: #ffc000;
+}
+
+.menu.carrusel > span > span {
+  background: #00a53c;
+}
+
+.menu.videos > span > span {
+  background: #b81800;
+}
+
+.menu.submundo > span > span {
+    background: #9600b4;
+}
+
+.menu:hover > span {
+    height: 100%; 
+}
+h1{font-size:26pt;margin:40px 0;}
+
+ul{
+    float: left;
+    list-style-type: none;
+    padding: 0; 
+    /* AÑADIMOS */
+    position: relative; 
+    left: 50%;
+    }
+li{
+    float: left;
+    /* AÑADIMOS */
+    position: relative; 
+    right: 50%;
+    }
+
+
+p {
+  margin: 16px;
+  font-size: 16px;//TAMAÑO DE LOS DERECHOS RESERVADOS
+  color: #ccc;
+  text-transform: uppercase;
+  font-weight: 600;
+  transition: all 1s ease-in-out;
+  position: relative;
+
+  &::before {
+    content: attr(data-item);
+    transition: all 1s ease-in-out;
+    color: #8254ff;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 0;
+    overflow: hidden;
+  }
+
+  &:hover {
+    &::before {
+      width: 100%;
+    }
+  }
+}
+
+
+}
+
+// Developed by http://grohit.com/
+footer {
+    background-color: transparent;
+    color: white;
+    text-align: center;
+}
+
+  a {
+    text-decoration: none;
+    color: inherit;
+    border-bottom: 1px solid;
+
+    &:hover {
+      border-bottom: 1px transparent;
+    }
+  }
+}
+
+/* ========================= */
+/* VIDEOS */
+/* ========================= */
+
+.contenedor-videos{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    margin-top:40px;
+}
+
+.carrusel-videos{
+    display:flex;
+    gap:20px;
+    width:900px;
+    overflow:hidden;
+    scroll-behavior:smooth;
+}
+
+.carrusel-videos video{
+    width:250px;
+    height:350px;
+    object-fit:cover;
+    border-radius:20px;
+    cursor:pointer;
+    flex-shrink:0;
+    transition:0.3s;
+}
+
+.carrusel-videos video:hover{
+    transform:translateY(-8px);
+}
+
+.boton{
+    width:60px;
+    height:60px;
+    border:none;
+    border-radius:50%;
+    font-size:30px;
+    cursor:pointer;
+}
+
+.visor{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.9);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.visor video{
+    max-width:90%;
+    max-height:90%;
+}
+
+.cerrar{
+    position:absolute;
+    top:20px;
+    right:40px;
+    color:white;
+    font-size:40px;
+    cursor:pointer;
+}
+body, h2, h3, h4, h5, h6, p, div, a, footer {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 12pt;
+    color: white;
+    text-align: center;
+}
+
+body,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+div,
+a,
+li,
+ul,
+footer {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 12pt;
+    color: white;
+    text-align: center;
+}
+
+ .contenedor-videos {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center !important;
+    align-items: center !important;
+}
+    </style>
+</head>
+<body background="Imagenes/Flor de cerezo dia.jpg">
+  
+  <ul>
+<li><a class="menu inicio" href="Inicio.html" data-title="Inicio"><span>
+    <span>Inicio</span>
+  </span></a></li>
+<li><a class="menu carrusel" href="Carrusel.html" data-title="Carrusel de creaciones">
+  <span>
+    <span>Carrusel de creaciones</span>
+  </span>
+  </a></li>
+  <li><a class="menu videos" href="Videos.html" data-title="Videos HTML/MINECRAFT">
+  <span>
+    <span>Videos HTML/MINECRAFT</span>
+  </span>
+  </a></li>
+    <li><a class="menu submundo" href="#" data-title="Videos de Submundos">
+  <span>
+    <span>Videos de Submundos</span>
+  </span>
+  </a></li>
+</ul>
+  
+  
+  
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+ <h1>VIDEOS DE LOS SUBMUNDOS</h1>
+
+<div class="contenedor-videos">
+
+<button class="boton" onclick="moverIzquierda()">❮</button>
+
+<div class="carrusel-videos" id="carrusel">
+
+<video src="Videos/Semilla1.mp4" controls></video>
+
+<video src="Videos/Semillas 2.mp4" controls></video>
+
+<video src="Videos/Semillas 3.mp4" controls></video>
+
+<video src="Videos/Semillas 4.mp4" controls></video>
+
+<video src="Videos/Semillas 5.mp4" controls></video>
+
+<video src="Videos/Semillas 6.mp4" controls></video>
+
+</div>
+
+<button class="boton" onclick="moverDerecha()">❯</button>
+
+</div>
+
+<div id="visor" class="visor">
+
+<span class="cerrar" onclick="cerrarVideo()">✖</span>
+
+<video id="videoGrande" controls></video>
+
+</div>
+
+
+
+    <footer>
+        <center><p style="color:white;">© 2026 Minecraft. Todos los derechos reservados.</p></center>
+    </footer>
+<script>
+
+const carrusel = document.getElementById("carrusel");
+
+function moverDerecha(){
+    carrusel.scrollBy({
+        left:270,
+        behavior:"smooth"
+    });
+}
+
+function moverIzquierda(){
+    carrusel.scrollBy({
+        left:-270,
+        behavior:"smooth"
+    });
+}
+
+const videos = document.querySelectorAll(".carrusel-videos video");
+
+videos.forEach(function(video){
+
+    video.addEventListener("click",function(){
+
+        document.getElementById("visor").style.display="flex";
+
+        const visor = document.getElementById("videoGrande");
+
+        visor.src = this.src;
+
+        visor.play();
+
+    });
+
+});
+
+function cerrarVideo(){
+
+    const visor = document.getElementById("videoGrande");
+
+    visor.pause();
+
+    document.getElementById("visor").style.display="none";
+
+}
+
+</script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Minecraft</title>
+	 <link rel="icon" href="Imagenes/m2.jpeg" type="image/x-icon">
+	<style>
+ body {
+ .menu {
+  display: block;
+  position: relative;
+  height: 76px;
+  width: 120px;
+  margin: 0;
+  overflow: hidden;
+}
+
+/* Bordes superiores */
+
+.menu.inicio {
+  border-top: #ffc000 0.3em solid;
+}
+
+.menu.videos {
+  border-top: #b81800 0.3em solid;
+}
+
+.menu.carrusel {
+  border-top: #00a53c 0.3em solid;
+}
+
+.menu.submundo {
+  border-top: #9600b4 0.3em solid;
+}
+
+.menu > span {
+  display: block;
+  position: absolute;
+  overflow: hidden;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 0%;
+  transition: 0.5s ease-in-out;
+  -webkit-transition: 0.5s ease-in-out;
+}
+
+.menu:after, .menu > span > span {
+  display: block;
+  text-align: center;
+  border-radius: 0em;
+  padding: 2em 0 1.5em;
+}
+
+.menu:after {
+  content: attr(data-title);
+  width: 100%;
+  background: #000;
+  color: #fff; 
+}
+
+.menu > span > span {
+  width: 120px;
+  color: #fff;
+}
+
+.menu.inicio > span > span {
+  background: #ffc000;
+}
+
+.menu.carrusel > span > span {
+  background: #00a53c;
+}
+
+.menu.videos > span > span {
+  background: #b81800;
+}
+
+.menu.submundo > span > span {
+    background: #9600b4;
+}
+
+.menu:hover > span {
+    height: 100%; 
+}
+
+ul{
+    float: left;
+    list-style-type: none;
+    padding: 0; 
+    /* AÑADIMOS */
+    position: relative; 
+    left: 50%;
+    }
+li{
+    float: left;
+    /* AÑADIMOS */
+    position: relative; 
+    right: 50%;
+    }
+  
+//PARA EL TÍTULO DE MINECRAFT ARRIBA
+div {
+  color: #727272;
+  text-align: center;
+}
+
+p {
+  margin: 16px;
+  font-size: 16px;//TAMAÑO DE LOS DERECHOS RESERVADOS
+  color: #ccc;
+  text-transform: uppercase;
+  font-weight: 600;
+  transition: all 1s ease-in-out;
+  position: relative;
+
+  &::before {
+    content: attr(data-item);
+    transition: all 1s ease-in-out;
+    color: #8254ff;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 0;
+    overflow: hidden;
+  }
+
+  &:hover {
+    &::before {
+      width: 100%;
+    }
+  }
+}
+
+
+}
+
+// Developed by http://grohit.com/
+footer {
+  position: absolute;
+  font-size: 12px;
+  bottom: 0;
+  width: 100%;
+  height: 60px;
+  line-height: 60px;
+  font-size: 14px;
+  background-color: #f1f1f1;
+  color: #000000;
+  text-align: center;
+
+  a {
+    text-decoration: none;
+    color: inherit;
+    border-bottom: 1px solid;
+
+    &:hover {
+      border-bottom: 1px transparent;
+    }
+  }
+}
+    </style>
+</head>
+<body background="Imagenes/m2.jpeg">
+  <div>PONER TITULO DE MINECRAFT</div>
+  <ul>
+<li><a class="menu inicio" href="Index.html" data-title="Inicio"><span>
+    <span>Inicio</span>
+  </span></a></li>
+<li><a class="menu carrusel" href="#" data-title="Carrusel de creaciones">
+  <span>
+    <span>Carrusel de creaciones</span>
+  </span>
+  </a></li>
+  <li><a class="menu videos" href="Videos.html" data-title="Videos HTML/MINECRAFT">
+  <span>
+    <span>Videos HTML/MINECRAFT</span>
+  </span>
+  </a></li>
+    <li><a class="menu submundo" href="Submundos.html" data-title="Videos de Submundos">
+  <span>
+    <span>Videos de Submundos</span>
+  </span>
+  </a></li>
+</ul>
+  
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+   <p>CARRUSEL</p>
+
+    <footer>
+        <center><p>© 2026 Minecraft. Todos los derechos reservados.</p></center>
+    </footer>
+</body>
+</html>
